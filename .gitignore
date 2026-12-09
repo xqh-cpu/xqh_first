@@ -1,0 +1,33 @@
+# Keil 编译输出目录
+project/Objects/
+project/Listings/
+**/Objects/
+**/Listings/
+
+# Keil 个人配置
+*.uvoptx
+*.uvguix.*
+*.scvd
+DebugConfig/
+
+# Keil 编译生成文件
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.axf
+*.elf
+*.map
+*.hex
+*.bin
+*.build_log.htm
+*.htm
+*.lst
+*.iex
+
+# Windows 临时文件
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
